@@ -1,0 +1,21 @@
+MISSION DÉCOLLAGE
+
+1. Décompresse ce dossier.
+2. Ouvre 02_TP_guide_Cockpit.pdf et suis les consignes de la première page.
+3. Ouvre le dossier projet-depart dans VS Code.
+4. Ouvre projet-depart/index.html dans ton navigateur.
+5. Écris ton JavaScript dans projet-depart/cockpit.js.
+
+Avant chaque exercice, complète le tableau et écris ta prévision.
+Tu peux consulter 01_Cours_DOM_Cockpit.pdf pendant le travail.
+Complète aussi 03_Texte_a_trous_Cockpit.pdf selon la consigne du formateur.
+
+Le HTML et le CSS sont prêts. Le fichier assistance.js est fourni et reste
+tel quel. Au départ, aucun bouton ne réagit car cockpit.js est à compléter.
+
+Tu peux remplir les PDF dans un lecteur compatible ou les imprimer.
+Enregistre tes réponses dans une copie, puis ferme-la et rouvre-la pour
+vérifier qu'elles sont bien conservées.
+
+Rends le dossier projet-depart complet, ton TP avec les tableaux remplis
+et le texte à trous. Garde les mêmes noms de fichiers et leurs sous-dossiers.
